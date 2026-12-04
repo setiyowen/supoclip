@@ -8,9 +8,13 @@ and download a new range only when the cut extends past what is stored.
 
 from __future__ import annotations
 
+<<<<<<< HEAD
 from concurrent.futures import ThreadPoolExecutor
 import fcntl
 import inspect
+=======
+from src import fcntl
+>>>>>>> 3122dae0 (chore: Windows local setup (fcntl mock, start scripts) + Next 14 for local run)
 import json
 import logging
 import os

@@ -9,7 +9,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
+<<<<<<< HEAD
 from typing import Annotated, Any, Callable, Literal, NamedTuple, Optional, Sequence
+=======
+from typing import Literal
+from src import fcntl
+>>>>>>> 3122dae0 (chore: Windows local setup (fcntl mock, start scripts) + Next 14 for local run)
 import hashlib
 import json
 import os
